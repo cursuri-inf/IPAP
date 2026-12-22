@@ -30,6 +30,9 @@ Caietele de bază rulează și pe CPU. Când un caiet are nevoie de GPU, scrie e
 | 5 | [L4_neuron_si_retea.ipynb](saptamana-04/L4_neuron_si_retea.ipynb) | Laboratorul 5: clasificați pinguini cu un neuron, completați o rețea cu ReLU și alegeți câți neuroni ascunși îi trebuie. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-04/L4_neuron_si_retea.ipynb) |
 | 6 | [curs05_demonstratii.ipynb](saptamana-05/curs05_demonstratii.ipynb) | Demonstrațiile de la cursul 6 (curbele de învățare, lotul, optimizatorii, scriptul de antrenare), cu rezultatele salvate. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-05/curs05_demonstratii.ipynb) |
 | 6 | [L5_bucla_completa.ipynb](saptamana-05/L5_bucla_completa.ipynb) | Laboratorul 6: completați validarea din bucla completă, citiți curbele, alegeți optimizatorul și rata și rulați scriptul de antrenare. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-05/L5_bucla_completa.ipynb) |
+| 7 | [curs07_demonstratii.ipynb](saptamana-07/curs07_demonstratii.ipynb) | Demonstrațiile de la cursul 7 (codarea categoriilor, scurgerea prin durata apelului, pragul după cost, arbori HGB, oprire timpurie, dropout, penalizare și 5 semințe), cu rezultatele salvate. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-07/curs07_demonstratii.ipynb) |
+| 7 | [L7_retea_si_referinta.ipynb](saptamana-07/L7_retea_si_referinta.ipynb) | Laboratorul 7: aplicați preprocesarea, referințele clasice, regularizarea și pragul după cost pe plecarea clienților (Telco Churn), pe procesor. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-07/L7_retea_si_referinta.ipynb) |
+| 7 | [P1_propunerea.ipynb](saptamana-07/P1_propunerea.ipynb) | Șablonul pentru propunerea de proiect individual (P1): cele patru rânduri, datele, explorarea, împărțirea fără scurgeri, referința pe validare și declarația AI. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-07/P1_propunerea.ipynb) |
 | 8 | [curs08_demonstratii.ipynb](saptamana-08/curs08_demonstratii.ipynb) | Demonstrațiile de la cursul 8 (convoluția, rețeaua convoluțională, filtrele, augmentarea), cu rezultatele salvate. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-08/curs08_demonstratii.ipynb) |
 | 8 | [L8_clasificator_imagini.ipynb](saptamana-08/L8_clasificator_imagini.ipynb) | Laboratorul 8: construiți o rețea convoluțională pe fotografii color, o comparați cu rețeaua densă, adăugați augmentarea și o măsurați pe test (cu GPU, dacă e disponibil). | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-08/L8_clasificator_imagini.ipynb) |
 | 9 | [curs09_demonstratii.ipynb](saptamana-09/curs09_demonstratii.ipynb) | Demonstrațiile de la cursul 9 (modelul preantrenat, înghețarea și stratul nou, reglajul fin, Grad-CAM, scurtătura), cu rezultatele salvate. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cursuri-inf/IPAP/blob/main/saptamana-09/curs09_demonstratii.ipynb) |
@@ -51,6 +54,13 @@ Caietele din folderul `rampa` sunt pentru traseele Rampă și Nivelare Python, r
 Caietele `cursNN_demonstratii` conțin demonstrațiile de la curs, cu rezultatele salvate: le puteți citi fără să le rulați, apoi le rulați și schimbați câte un număr, ca să vedeți ce se schimbă.
 
 Caietele următoare apar aici pe măsură ce ajungem la ele.
+
+## Seturi de date găzduite în depozit
+
+Pentru ca demonstrațiile și laboratoarele din săptămâna 7 să pornească sigur în Colab fără dependențe externe instabile, folderul `date/` include două seturi publice cu licențe permisive:
+
+- `date/bank_marketing.csv`: Bank Marketing (UCI Machine Learning Repository, Moro, Cortez și Rita, 2014, licența CC BY 4.0).
+- `date/telco_churn.csv`: Telco Customer Churn (IBM Sample Data Sets, licența Apache 2.0).
 
 ## Dacă ceva nu merge
 
